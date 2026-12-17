@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>RemoteServer</AssemblyName>
+    <RootNamespace>RemoteControl.Server</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Update="ServerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ServerForm.Designer.cs">
+      <DependentUpon>ServerForm.cs</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,17 @@
+E:\tailieu\Laptrinhmang\TH3\Server\obj\Debug\net8.0-windows\Server.GeneratedMSBuildEditorConfig.editorconfig
+E:\tailieu\Laptrinhmang\TH3\Server\obj\Debug\net8.0-windows\Server.AssemblyInfoInputs.cache
+E:\tailieu\Laptrinhmang\TH3\Server\obj\Debug\net8.0-windows\Server.AssemblyInfo.cs
+E:\tailieu\Laptrinhmang\TH3\Server\obj\Debug\net8.0-windows\Server.csproj.CoreCompileInputs.cache
+E:\tailieu\Laptrinhmang\TH3\Server\bin\Debug\net8.0-windows\RemoteServer.exe
+E:\tailieu\Laptrinhmang\TH3\Server\bin\Debug\net8.0-windows\RemoteServer.deps.json
+E:\tailieu\Laptrinhmang\TH3\Server\bin\Debug\net8.0-windows\RemoteServer.runtimeconfig.json
+E:\tailieu\Laptrinhmang\TH3\Server\bin\Debug\net8.0-windows\RemoteServer.dll
+E:\tailieu\Laptrinhmang\TH3\Server\bin\Debug\net8.0-windows\RemoteServer.pdb
+E:\tailieu\Laptrinhmang\TH3\Server\obj\Debug\net8.0-windows\RemoteServer.dll
+E:\tailieu\Laptrinhmang\TH3\Server\obj\Debug\net8.0-windows\refint\RemoteServer.dll
+E:\tailieu\Laptrinhmang\TH3\Server\obj\Debug\net8.0-windows\RemoteServer.pdb
+E:\tailieu\Laptrinhmang\TH3\Server\obj\Debug\net8.0-windows\Server.genruntimeconfig.cache
+E:\tailieu\Laptrinhmang\TH3\Server\obj\Debug\net8.0-windows\ref\RemoteServer.dll
+E:\tailieu\Laptrinhmang\TH3\Server\obj\Debug\net8.0-windows\RemoteControl.Server.ServerForm.resources
+E:\tailieu\Laptrinhmang\TH3\Server\obj\Debug\net8.0-windows\Server.csproj.GenerateResource.cache
+E:\tailieu\Laptrinhmang\TH3\Server\obj\Debug\net8.0-windows\Server.csproj.Up2Date
